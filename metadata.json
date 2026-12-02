@@ -1,0 +1,6 @@
+{
+  "name": "RD LYNX ALL-IN-ONE",
+  "description": "A sleek dark-themed all-in-one studio hub featuring Voice Studio, Gaming Hub, Media Studio, and Developer Hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

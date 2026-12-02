@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RD LYNX ALL-IN-ONE</string>
+    <string name="brand_tagline">Unified Creative &amp; Tech Suite</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_gaming">Gaming</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_dev">Dev</string>
+    <string name="section_voice_studio">Voice Studio</string>
+    <string name="section_gaming_hub">Gaming Hub</string>
+    <string name="section_media_studio">Media Studio</string>
+    <string name="section_developer_hub">Developer Hub</string>
+    <string name="home_sections_header">Explore Workspaces</string>
+    <string name="home_quick_status">All systems ready • Sample Workspace</string>
+    <string name="back_button_desc">Navigate back</string>
+</resources>
